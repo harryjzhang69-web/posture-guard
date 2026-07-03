@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\Harryjzhang\CodeBuddy\Claw\posture_guard\src\pet\pet_picker.py", line 24, in <module>
+    from pet.pet_state import ANIMALS
+ModuleNotFoundError: No module named 'pet'

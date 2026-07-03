@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+localpycs/
+build/
+dist/
+releases/
+_pkg_v4.2.0/
+*.exe
+*.zip
+*.pkg
+*.pyz
+xref-*.html
+*.log
+*.toc
